@@ -160,3 +160,32 @@ document.addEventListener('mouseout', (e) =>{
     const img = document.getElementById(link.dataset.img);
     if (img) img.style.opacity = 0;
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    const counters = document.querySelectorAll('.counter');
+    const duration = 1500; // speed numbers
+
+    const animate = (el) => {
+        const target = parseInt(el.dataset.target, 10) || 0;
+        const start = performance.now();
+
+        const tick = (now) => {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.round(target * eased);
+            if (progress < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+    };
+
+    const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animate(entry.target);
+                obs.unobserve(entry.target);
+            }
+        });
+    }, {threshold: 0.5});
+
+    counters.forEach(c => observer.observe(c));
+});
