@@ -629,7 +629,17 @@ hr.scan::after{
 
 @media(max-width:768px){
     .about-section{
+        flex-direction: column-reverse;
         padding: 0 30px;
+    }
+
+    .about-text p{
+        font-size: 20px;
+    }
+
+    .about-foto img{
+        width: 200px;
+        border-radius: 20px;
     }
 }
 
