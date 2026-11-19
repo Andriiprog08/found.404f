@@ -610,12 +610,21 @@ hr.scan::after{
 }
 
 .about-section{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
     margin-top: 40px;
     padding: 0px 180px;
 }
 
-.about-section p{
-    margin: 4px 0;
+.about-text p{
+    margin: 5px 0;
+    font-size: 30px;
+}
+
+.about-foto img{
+    width: 400px;
+    border-radius: 20px;
 }
 
 @media(max-width:768px){
