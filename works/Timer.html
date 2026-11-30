@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project | Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Carter+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" type="image/png" href="../img/favicon.png">
+</head>
+<body>
+    <div id="bg-placeholder"></div>
+    <div id="header-placeholder"></div>
+
+    <main id="page-content">
+        <div class="primary-info-project">
+            <div class="primary-img-projects-block">
+                <img class="primary-img-projects" src="../img/Timer.png" alt="Timer app">
+            </div>
+            <div class="info-block-project">
+                <h1>Timer</h1>
+                <hr class="scan">
+                <div class="block-table-and-p-project">
+                    <div class="table-project-block">
+                        <table class="brief-description-project">
+                            <tbody>
+                                <tr>
+                                    <td>Project type:</td>
+                                    <td class="td-special">Personal projects</td>
+                                </tr>
+                                <tr>
+                                    <td>Type:</td>
+                                    <td class="td-special">Desktop countdown timer for Windows, with an installer</td>
+                                </tr>
+                                <tr>
+                                    <td>Year:</td>
+                                    <td class="td-special">2026</td>
+                                </tr>
+                                <tr>
+                                    <td>Language:</td>
+                                    <td class="td-special">ENG</td>
+                                </tr>
+                                <tr>
+                                    <td>Framework:</td>
+                                    <td class="td-special">Electron</td>
+                                </tr>
+                                <tr>
+                                    <td>Data storage:</td>
+                                    <td class="td-special">sessionStorage</td>
+                                </tr>
+                                <tr>
+                                    <td>Design:</td>
+                                    <td class="td-special">Dark minimal design. A large bold display with grey separators sits in a rounded dark card with a white outline and a flat offset shadow. The buttons follow the same style and are color-coded: green for Start, amber for Pause, red for Stop, and a plain dark one for settings. The font is monospace.</td>
+                                </tr>
+                                <tr>
+                                    <td>Core technologies:</td>
+                                    <td class="td-special">HTML, CSS, JavaScript (vanilla, no frameworks)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="info-p-block-project">
+                        <p>Timer is a simple countdown timer built to practice the basics of JavaScript: DOM, events, intervals and browser storage.<br> It started as a stopwatch, then became a countdown timer, and was packed as a Windows desktop app with Electron.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section class="how">
+            <h2 class="how-title">How the app works</h2>
+            <ol class="how-list">
+                <li class="how-step">
+                    <div class="how-step-media">
+                        <img class="how-step-img" src="../img/Timer.png" alt="Main screen">
+                    </div>
+                    <div class="how-step-text">
+                        <p>It all starts on the main screen. In the middle is a large display with hours, minutes and seconds. Below it are three buttons: Start, Pause and Stop. At the bottom is the “Show settings” button.</p>
+                    </div>
+                </li>
+                <li class="how-step">
+                    <div class="how-step-media">
+                        <img class="how-step-img" src="../img/Timer-img/Timer-open.png" alt="Settings">
+                    </div>
+                    <div class="how-step-text">
+                        <p>First, the user presses “Show settings” and enters the time in three fields: hours, minutes and seconds. The display changes at once while typing, so there is no need for a confirm button. Empty or negative values are treated as zero.</p>
+                    </div>
+                </li>
+                <li class="how-step">
+                    <div class="how-step-media">
+                        <img class="how-step-img" src="../img/Timer-img/Timer-run.png" alt="Running timer">
+                    </div>
+                    <div class="how-step-text">
+                        <p>Next, the user presses Start and the timer counts down. Pause stops it and Start continues from the same moment. Stop resets the timer to the full time. The remaining time is calculated from the real clock, so the timer stays accurate.</p>
+                    </div>
+                </li>
+                <li class="how-step how-step-center">
+                    <div class="how-step-text">
+                        <p>When the display reaches 00:00:00, the timer stops and an alarm sound plays. The sound continues until the user presses Stop, which also resets the timer so it is ready for the next run.</p>
+                    </div>
+                </li>
+                <li class="how-step how-step-center">
+                    <div class="how-step-text">
+                        <p>Finally, the app is built into a Windows installer with electron-builder. The installer lets the user choose the install folder, for example on disk D, and creates shortcuts on the desktop and in the Start menu.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+    </main>
+    <script src="../script.js"></script>
+    <div class="cursor-target" id="cursorTarget"></div>
+</body>
+</html>
