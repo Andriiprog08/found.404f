@@ -61,6 +61,16 @@ b{
     color: var(--text-secondary);
 }
 
+.web-update{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.web-update p {
+    color: red;
+    font-size: 25px;
+}
+
 #page-content{
     transition: opacity 0.25s ease;
 }
