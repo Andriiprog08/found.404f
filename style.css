@@ -803,6 +803,12 @@ hr.scan::after{
         gap: 20px;
     }
 
+    .block-table-and-p-project tr{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
     .table-project-block,
     .info-p-block-project {
         padding: 10px 0;
